@@ -3,6 +3,12 @@ Please feel welcome to reach out for collaborations and also please please feel 
 
 # Change Log:
 
+## 26/05
+- Added teleop robot arms and nod detector projects.
+- Temporarily hidden About, Experience, Education sections and Download CV button.
+- Fixed mobile hero: photo now appears above text.
+- Disabled auto-generate CV PDF GitHub Action.
+
 ## 25/04/07
 - Added education section
 - Added first edition of career timeline, based on Git Diagrams of Mermaid. For mobile pages, it is horizontal.

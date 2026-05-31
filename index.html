@@ -174,10 +174,14 @@
             <div class="flex justify-between items-center">
                 <a href="#" class="text-xl font-bold text-blue-600" onclick="window.scrollTo(0, 0)">Kağan K. Aytekin</a>
                 <nav class="hidden md:flex space-x-8">
+                    <!-- TEMP: About and Education nav links commented out
                     <a href="#about" class="text-gray-700 hover:text-blue-600 transition">About</a>
+                    -->
                     <a href="#projects" class="text-gray-700 hover:text-blue-600 transition">Projects</a>
-                    <a href="#experience" class="text-gray-700 hover:text-blue-600 transition">Experience</a>
+                    <!-- <a href="#experience" class="text-gray-700 hover:text-blue-600 transition">Experience</a> -->
+                    <!-- TEMP: Education nav link commented out
                     <a href="#education" class="text-gray-700 hover:text-blue-600 transition">Education</a>
+                    -->
                 </nav>
                 <button id="menu-toggle" class="md:hidden focus:outline-none">
                     <i class="fas fa-bars text-gray-700 text-xl"></i>
@@ -186,10 +190,14 @@
         </div>
         <!-- Mobile Menu (Initially Hidden) -->
         <nav id="mobile-menu" class="hidden flex flex-col space-y-4 px-6 py-4 bg-white shadow-md md:hidden">
+            <!-- TEMP: About and Education mobile nav links commented out
             <a href="#about" class="text-gray-700 hover:text-blue-600 transition">About</a>
+            -->
             <a href="#projects" class="text-gray-700 hover:text-blue-600 transition">Projects</a>
-            <a href="#experience" class="text-gray-700 hover:text-blue-600 transition">Experience</a>
+            <!-- <a href="#experience" class="text-gray-700 hover:text-blue-600 transition">Experience</a> -->
+            <!-- TEMP: Education mobile nav link commented out
             <a href="#education" class="text-gray-700 hover:text-blue-600 transition">Education</a>
+            -->
         </nav>
     </header>
     
@@ -219,13 +227,15 @@
                     <a href="https://github.com/kkaytekin" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-medium hover:bg-blue-50 transition text-center">
                         <i class="fab fa-github"></i>
                     </a>
+                    <!-- TEMP: Download CV button commented out
                     <a href="cv.pdf" download class="border border-white text-white px-6 py-3 rounded-lg font-medium hover:bg-white hover:bg-opacity-10 transition flex items-center justify-center gap-2">
                         <i class="fas fa-download"></i>
                         Download CV
                     </a>
+                    -->
                 </div>
             </div>
-            <div class="md:w-1/2 flex justify-center">
+            <div class="md:w-1/2 flex justify-center order-first md:order-last mb-8 md:mb-0">
                 <div class="w-64 h-64 md:w-80 md:h-80 rounded-full border-4 border-white bg-gray-200 overflow-hidden shadow-xl">
                     <img src="figures/2024-07-21_Fotos-Kagan_05-k.png" alt="Kağan K. Aytekin - Machine Learning and Robotics Engineer" class="w-full h-full object-cover">
                 </div>
@@ -233,7 +243,7 @@
         </div>
     </section>
 
-    <!-- About Section -->
+    <!-- TEMP: About section commented out
     <section id="about" class="py-16 bg-white">
         <div class="container mx-auto px-6">
             <h2 class="text-3xl font-bold text-center mb-12 section-title">About Me</h2>
@@ -254,48 +264,11 @@
                         autonomous driving enhancements. I am eager to contribute my skills to forward-thinking projects in challenging
                         environments.
                     </p>
-                    <!-- <div class="grid grid-cols-2 gap-4 mt-8">
-                        <div class="flex items-center">
-                            <div class="bg-blue-100 text-blue-600 p-3 rounded-full mr-4">
-                                <i class="fas fa-birthday-cake"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-semibold">Age</h4>
-                                <p class="text-gray-600">29</p>
-                            </div>
-                        </div>
-                        <div class="flex items-center">
-                            <div class="bg-blue-100 text-blue-600 p-3 rounded-full mr-4">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-semibold">Location</h4>
-                                <p class="text-gray-600">Stuttgart, DE</p>
-                            </div>
-                        </div>
-                        <div class="flex items-center">
-                            <div class="bg-blue-100 text-blue-600 p-3 rounded-full mr-4">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-semibold">Email</h4>
-                                <p class="text-gray-600">john.doe@example.com</p>
-                            </div>
-                        </div>
-                        <div class="flex items-center">
-                            <div class="bg-blue-100 text-blue-600 p-3 rounded-full mr-4">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-semibold">Phone</h4>
-                                <p class="text-gray-600">(415) 555-1234</p>
-                            </div>
-                        </div>
-                    </div> -->
                 </div>
             </div>
         </div>
     </section>
+    -->
 
     <!-- Projects Section -->
     <section id="projects" class="py-16 bg-gray-50">
@@ -756,8 +729,8 @@
         </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="py-16 bg-gray-50">
+    <!-- TEMP: hidden via display:none, restore by removing the style attribute -->
+    <section id="experience" class="py-16 bg-gray-50" style="display:none">
         <div class="container mx-auto px-6">
             <h2 class="text-3xl font-bold text-center mb-12 section-title">Work Experience</h2>
             <div class="relative max-w-3xl mx-auto overflow-hidden">
@@ -984,8 +957,8 @@
         </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education" class="py-16 bg-gray-50">
+    <!-- TEMP: hidden via display:none, restore by removing the style attribute -->
+    <section id="education" class="py-16 bg-gray-50" style="display:none">
         <div class="container mx-auto px-6">
             <h2 class="text-3xl font-bold text-center mb-12 section-title">Education</h2>
             <div class="relative max-w-3xl mx-auto overflow-hidden">
